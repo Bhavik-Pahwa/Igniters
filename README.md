@@ -1,0 +1,184 @@
+# 🌊 JAL Sutra - Water Quality Monitoring System
+
+A comprehensive web-based water quality monitoring system for heavy metal pollution assessment, built with Node.js and MongoDB.
+
+## 🔥 Features
+
+### 🧪 Water Quality Analysis
+- **Heavy Metal Detection**: Monitor Lead, Cadmium, Chromium, Arsenic, Mercury
+- **Real-time Calculations**: HPI, HEI, Contamination Degree indices
+- **Data Visualization**: Interactive charts and analytics
+- **Historical Tracking**: Store and analyze water quality trends
+
+### 🔐 User Management
+- **Secure Authentication**: JWT-based login system
+- **Role-based Access**: Admin and user permissions
+- **Data Protection**: Secure API endpoints
+
+### 📊 Advanced Analytics
+- **Pollution Indices**: Automated calculation of water quality standards
+- **Trend Analysis**: Historical data insights
+- **Export Capabilities**: Data export for research
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js 18+
+- MongoDB Atlas account
+- Vercel account (for deployment)
+
+### Local Development
+
+1. **Clone and Install**
+   ```bash
+   git clone <your-repo>
+   cd Igniters
+   npm install
+   ```
+
+2. **Environment Setup**
+   ```bash
+   # Create .env file
+   MONGODB_URI=your_mongodb_connection_string
+   JWT_SECRET=your_jwt_secret_key
+   ```
+
+3. **Run Locally**
+   ```bash
+   npm start
+   # App runs on http://localhost:5050
+   ```
+
+## 🌐 Deployment (Vercel)
+
+### One-Click Deploy
+
+```bash
+npx vercel login
+npx vercel
+npx vercel env add JWT_SECRET
+npx vercel env add MONGODB_URI
+```
+
+**Environment Variables:**
+- `JWT_SECRET`: Strong secret for JWT tokens
+- `MONGODB_URI`: MongoDB Atlas connection string
+
+### MongoDB Setup
+1. Create [MongoDB Atlas](https://mongodb.com/atlas) account
+2. Create cluster (free tier available)
+3. Create database user with read/write permissions
+4. Whitelist all IPs (0.0.0.0/0)
+5. Copy connection string
+
+## 📱 Application Pages
+
+- **🏠 Home (`/`)**: Landing page and system overview
+- **🔑 Login (`/login.html`)**: User authentication
+- **📊 Dashboard (`/dashboard.html`)**: Main control panel
+- **📝 Data Entry (`/data add.html`)**: Submit water samples
+- **📈 Analytics (`/analytics.html`)**: View trends and insights
+- **🧮 Calculator (`/calculate index.html`)**: Water quality indices
+- **🗺️ Map (`/map.html`)**: Geographic data visualization
+
+## 🔗 API Endpoints
+
+### Authentication
+- `POST /login` - User login
+- `POST /api/register` - User registration
+
+### Water Quality Data
+- `POST /add-data` - Submit sample data
+- `GET /api/readings` - Get all readings
+- `GET /api/readings/:id` - Get specific reading
+- `PUT /api/readings/:id` - Update reading (auth required)
+- `DELETE /api/readings/:id` - Delete reading (auth required)
+
+### Analytics
+- `GET /api/analytics` - Get calculated water quality indices
+
+## 🔐 Default Admin Account
+
+- **Username**: `admin`
+- **Password**: `admin123`
+
+*Change this immediately in production!*
+
+## 🛠️ Technical Stack
+
+### Frontend
+- **HTML5/CSS3**: Responsive design with Tailwind CSS
+- **JavaScript**: Vanilla JS for interactive features
+- **Charts**: Data visualization components
+
+### Backend
+- **Node.js**: Express.js framework
+- **MongoDB**: Atlas cloud database
+- **JWT**: Secure authentication
+- **Mongoose**: MongoDB object modeling
+
+### Deployment
+- **Vercel**: Serverless deployment platform
+- **Global CDN**: Fast worldwide access
+- **Auto HTTPS**: Secure connections
+
+## 📊 Water Quality Calculations
+
+The system calculates multiple pollution indices:
+
+- **HPI** (Heavy Metal Pollution Index): Overall pollution assessment
+- **HEI** (Heavy Metal Evaluation Index): Metal contamination levels
+- **Cd** (Contamination Degree): Pollution degree classification
+- **mCd** (Modified Contamination Degree): Enhanced assessment
+
+### Standards Used
+- **Lead**: 0.01 mg/L
+- **Cadmium**: 0.003 mg/L  
+- **Chromium**: 0.05 mg/L
+- **Arsenic**: 0.01 mg/L
+- **Mercury**: 0.006 mg/L
+
+## 📂 Project Structure
+
+```
+├── api/index.js              # Serverless API functions
+├── auth.js                   # Authentication logic
+├── database-mongo.js         # Database models and operations
+├── index.html                # Main application page
+├── login.html                # User authentication
+├── dashboard.html            # Control panel
+├── data add.html             # Data entry form
+├── analytics.html            # Data visualization
+├── calculate index.html      # Index calculator
+├── map.html                  # Geographic visualization
+├── script.js                 # Frontend JavaScript
+├── package.json              # Dependencies
+├── vercel.json               # Deployment configuration
+└── README.md                 # This file
+```
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit changes (`git commit -m 'Add amazing feature'`)
+4. Push to branch (`git push origin feature/amazing-feature`)
+5. Open Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🆘 Support
+
+- **Documentation**: Check `READY_TO_DEPLOY.md` for deployment help
+- **Issues**: Open GitHub issues for bugs
+- **Deployment**: See `VERCEL_DEPLOY.md` for detailed instructions
+
+## 🎯 Live Demo
+
+After deployment: `https://your-project.vercel.app`
+
+---
+
+**Built with ❤️ for water quality monitoring and environmental protection.**
